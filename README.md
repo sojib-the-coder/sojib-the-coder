@@ -6,7 +6,7 @@
 I'm a passionate Web Developer who loves building modern, responsive, and user-friendly websites.
 
 - 🌱 Currently learning Web Development
-- 💻 Practicing HTML, CSS, and JavaScript
+- 💻 Practicing JavaScript
 - 🎨 Interested in Frontend Development and UI Design
 - 📱 Focused on creating responsive websites for all devices
 - 🎯 Goal: Become a Professional Web Developer
@@ -16,10 +16,11 @@ I'm a passionate Web Developer who loves building modern, responsive, and user-f
 
 - HTML5
 - CSS3
-- JavaScript
+- wordpress
+- woocommerce
 - Responsive Web Design
 - Git & GitHub
-
+- figma
 📈 My Developer Mindset
 
 I believe in continuous learning, consistent practice, and building real-world projects to improve my skills every day.
