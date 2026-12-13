@@ -16,10 +16,12 @@ I'm a passionate Web Developer who loves building modern, responsive, and user-f
 
 - HTML5
 - CSS3
+- javaScript
 - wordpress
 - woocommerce
 - Responsive Web Design
 - Git & GitHub
+- photoshop
 - figma
 📈 My Developer Mindset
 
